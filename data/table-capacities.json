@@ -1,0 +1,280 @@
+{
+  "meta": {
+    "standardTableHeightIn": 30,
+    "comfortableEdgePerGuestIn": 24,
+    "minimumEdgePerGuestIn": 20,
+    "recommendedAisleClearanceIn": 60,
+    "maxGuests": 3000,
+    "maxTables": 400,
+    "source": "https://weddingseatplanner.page/wedding-table-calculator"
+  },
+  "headTables": {
+    "none": {
+      "id": "none",
+      "label": "No head table",
+      "seats": 0
+    },
+    "sweetheart": {
+      "id": "sweetheart",
+      "label": "Sweetheart table (2)",
+      "seats": 2
+    },
+    "head-8": {
+      "id": "head-8",
+      "label": "Head table (8)",
+      "seats": 8
+    },
+    "head-12": {
+      "id": "head-12",
+      "label": "Head table (12)",
+      "seats": 12
+    }
+  },
+  "roomGuidelines": {
+    "danceFloorSqFt": {
+      "smallMaxGuests": 80,
+      "smallSideFt": 16,
+      "mediumMaxGuests": 160,
+      "mediumSideFt": 20,
+      "largeSideFt": 24
+    },
+    "notes": [
+      "Dining area covers tables, pulled-out chairs, and 60 inch service aisles between round tables.",
+      "Full reception area adds allowance for a dance floor, bar, DJ or band, buffet or cake table, and walkways."
+    ]
+  },
+  "tables": [
+    {
+      "id": "32in-round",
+      "aliases": ["32", "32in", "round-32", "32-round", "cocktail"],
+      "label": "32-inch round (cocktail / bistro)",
+      "shape": "round",
+      "plannerShape": "round",
+      "dimensionsIn": { "diameter": 32 },
+      "circumferenceIn": 100.5,
+      "minSeats": 2,
+      "comfortableSeats": 2,
+      "maxSeats": 4,
+      "sqFtPerGuest": {
+        "diningMin": 12,
+        "diningRecommended": 14,
+        "receptionMin": 18,
+        "receptionRecommended": 22
+      },
+      "tablecloth": {
+        "lapLength": "72 in round (20 in drop)",
+        "floorLength": "90 in round (29 in drop) or 96 in round"
+      },
+      "notes": "Cocktail or sweetheart size; 2 seats for plated dinner, up to 4 for drinks."
+    },
+    {
+      "id": "48in-round",
+      "aliases": ["48", "48in", "round-48", "48-round"],
+      "label": "48-inch round",
+      "shape": "round",
+      "plannerShape": "round",
+      "dimensionsIn": { "diameter": 48 },
+      "circumferenceIn": 150.8,
+      "minSeats": 4,
+      "comfortableSeats": 6,
+      "maxSeats": 8,
+      "sqFtPerGuest": {
+        "diningMin": 12,
+        "diningRecommended": 15,
+        "receptionMin": 20,
+        "receptionRecommended": 25
+      },
+      "tablecloth": {
+        "lapLength": "90 in round (21 in drop)",
+        "floorLength": "108 in round (30 in drop)"
+      },
+      "notes": "Best at 4 to 6 guests; 8 drops edge space to 18.8 inches per guest."
+    },
+    {
+      "id": "54in-round",
+      "aliases": ["54", "54in", "round-54", "54-round"],
+      "label": "54-inch round",
+      "shape": "round",
+      "plannerShape": "round",
+      "dimensionsIn": { "diameter": 54 },
+      "circumferenceIn": 169.6,
+      "minSeats": 6,
+      "comfortableSeats": 7,
+      "maxSeats": 8,
+      "sqFtPerGuest": {
+        "diningMin": 12,
+        "diningRecommended": 15,
+        "receptionMin": 20,
+        "receptionRecommended": 25
+      },
+      "tablecloth": {
+        "lapLength": "90 in round (18 in drop)",
+        "midDrop": "108 in round (27 in drop)",
+        "floorLength": "120 in round (33 in drop, slight puddle)"
+      },
+      "notes": "Roomy at 6, sweet spot at 7, snug dinner fit at 8."
+    },
+    {
+      "id": "60in-round",
+      "aliases": ["60", "60in", "round-60", "60-round"],
+      "label": "60-inch round",
+      "shape": "round",
+      "plannerShape": "round",
+      "dimensionsIn": { "diameter": 60 },
+      "circumferenceIn": 188.5,
+      "minSeats": 6,
+      "comfortableSeats": 8,
+      "maxSeats": 10,
+      "sqFtPerGuest": {
+        "diningMin": 12,
+        "diningRecommended": 15,
+        "receptionMin": 22,
+        "receptionRecommended": 25
+      },
+      "tablecloth": {
+        "lapLength": "90 in round (15 in drop)",
+        "midDrop": "108 in round (24 in drop)",
+        "floorLength": "120 in round (30 in drop)"
+      },
+      "notes": "Most common wedding table; 8 gives 23.6 inches per guest, 9 gives 20.9 inches, 10 is tight at 18.8 inches."
+    },
+    {
+      "id": "66in-round",
+      "aliases": ["66", "66in", "round-66", "66-round"],
+      "label": "66-inch round",
+      "shape": "round",
+      "plannerShape": "round",
+      "dimensionsIn": { "diameter": 66 },
+      "circumferenceIn": 207.3,
+      "minSeats": 8,
+      "comfortableSeats": 9,
+      "maxSeats": 10,
+      "sqFtPerGuest": {
+        "diningMin": 12,
+        "diningRecommended": 15,
+        "receptionMin": 22,
+        "receptionRecommended": 25
+      },
+      "tablecloth": {
+        "lapLength": "108 in round (21 in drop)",
+        "midDrop": "120 in round (27 in drop)",
+        "floorLength": "132 in round (33 in drop, slight puddle)"
+      },
+      "notes": "Great when seating 9 to 10 guests while staying above 20 inches of edge per guest."
+    },
+    {
+      "id": "72in-round",
+      "aliases": ["72", "72in", "round-72", "72-round"],
+      "label": "72-inch round",
+      "shape": "round",
+      "plannerShape": "round",
+      "dimensionsIn": { "diameter": 72 },
+      "circumferenceIn": 226.2,
+      "minSeats": 8,
+      "comfortableSeats": 10,
+      "maxSeats": 12,
+      "sqFtPerGuest": {
+        "diningMin": 13,
+        "diningRecommended": 15,
+        "receptionMin": 22,
+        "receptionRecommended": 26
+      },
+      "tablecloth": {
+        "lapLength": "108 in round (18 in drop)",
+        "floorLength": "132 in round (30 in drop)"
+      },
+      "notes": "Seats 10 comfortably at 22.6 inches per guest; 12 is tight at 18.8 inches and widens cross-table conversation."
+    },
+    {
+      "id": "6ft-rect",
+      "aliases": ["6ft", "rect-6", "6ft-rectangle", "72x30"],
+      "label": "6-foot rectangular (72 x 30 in)",
+      "shape": "rect",
+      "plannerShape": "rect",
+      "dimensionsIn": { "length": 72, "width": 30 },
+      "minSeats": 6,
+      "comfortableSeats": 6,
+      "maxSeats": 8,
+      "joinedEndToEndExtraSeats": 6,
+      "sqFtPerGuest": {
+        "diningMin": 10,
+        "diningRecommended": 12,
+        "receptionMin": 18,
+        "receptionRecommended": 22
+      },
+      "tablecloth": {
+        "lapLength": "60 x 102 in (15 in drop)",
+        "floorLength": "90 x 132 in (30 in drop)"
+      },
+      "notes": "Seats 6 along the sides (24 inches each) or 8 with one guest at each end."
+    },
+    {
+      "id": "8ft-rect",
+      "aliases": ["8ft", "rect-8", "8ft-rectangle", "96x30"],
+      "label": "8-foot rectangular (96 x 30 in)",
+      "shape": "rect",
+      "plannerShape": "rect",
+      "dimensionsIn": { "length": 96, "width": 30 },
+      "minSeats": 6,
+      "comfortableSeats": 8,
+      "maxSeats": 10,
+      "joinedEndToEndExtraSeats": 8,
+      "sqFtPerGuest": {
+        "diningMin": 10,
+        "diningRecommended": 12,
+        "receptionMin": 18,
+        "receptionRecommended": 22
+      },
+      "tablecloth": {
+        "lapLength": "60 x 126 in (15 in drop)",
+        "floorLength": "90 x 156 in (30 in drop)"
+      },
+      "notes": "Seats 8 along the sides (24 inches each) or 10 with ends; each additional 8ft table joined end-to-end adds 8 seats."
+    },
+    {
+      "id": "banquet",
+      "aliases": ["16ft-banquet", "long-banquet", "banquet-16"],
+      "label": "16-foot banquet row (two joined 8ft x 30 in tables)",
+      "shape": "banquet",
+      "plannerShape": "rect",
+      "dimensionsIn": { "length": 192, "width": 30 },
+      "minSeats": 12,
+      "comfortableSeats": 16,
+      "maxSeats": 18,
+      "joinedEndToEndExtraSeats": 8,
+      "sqFtPerGuest": {
+        "diningMin": 10,
+        "diningRecommended": 12,
+        "receptionMin": 18,
+        "receptionRecommended": 21
+      },
+      "tablecloth": {
+        "lapLength": "2 x 60 x 126 in (15 in drop)",
+        "floorLength": "2 x 90 x 156 in (30 in drop)"
+      },
+      "notes": "Seats 16 along the sides with 24 inches per guest, or 18 with the two outer ends."
+    },
+    {
+      "id": "sweetheart",
+      "aliases": ["sweetheart-table", "couple", "4ft-sweetheart"],
+      "label": "Sweetheart table (48 x 30 in)",
+      "shape": "sweetheart",
+      "plannerShape": "rect",
+      "dimensionsIn": { "length": 48, "width": 30 },
+      "minSeats": 2,
+      "comfortableSeats": 2,
+      "maxSeats": 2,
+      "sqFtPerGuest": {
+        "diningMin": 16,
+        "diningRecommended": 20,
+        "receptionMin": 24,
+        "receptionRecommended": 30
+      },
+      "tablecloth": {
+        "lapLength": "60 x 84 in (15-18 in drop)",
+        "floorLength": "90 x 108 in (30 in drop)"
+      },
+      "notes": "Dedicated two-seat table for the couple facing the room; a 32-inch or 36-inch round also works."
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "name": "wedding-seating-chart-templates",
+  "version": "1.0.0",
+  "description": "Free wedding seating chart CSV guest-list templates and zero-dependency table capacity calculator CLI for WeddingSeatPlanner.page",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://weddingseatplanner.page/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/bitgate/wedding-seating-chart-templates.git"
+  },
+  "bugs": {
+    "url": "https://github.com/bitgate/wedding-seating-chart-templates/issues"
+  },
+  "keywords": [
+    "wedding",
+    "seating-chart",
+    "wedding-planning",
+    "csv-templates",
+    "table-layout",
+    "cli"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "bin": {
+    "wedding-table-calc": "./bin/table-calc.mjs"
+  },
+  "exports": {
+    ".": "./bin/table-calc.mjs",
+    "./data": "./data/table-capacities.json"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "files": [
+    "bin/",
+    "data/",
+    "templates/",
+    "README.md",
+    "LICENSE"
+  ]
+}
