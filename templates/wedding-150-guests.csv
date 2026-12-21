@@ -12,8 +12,8 @@ Maya Brooks,Brooks Household,College Friends,,Wild Mushroom Risotto,vegan,Peter 
 Leo & Clara Bennett,Bennett Family,Groom's Family,,Pan-Seared Salmon,,,
 Oliver Bennett,Bennett Family,Groom's Family,,Kids Pasta,kids; nut-allergy,Leo Bennett,
 Sophie Bennett,Bennett Family,Groom's Family,,Kids Pasta,kids; high-chair,Leo Bennett,
-Hannah Cho,Cho Household,Wedding Party,,Wild Mushroom Risotto,VIP; vegetarian,Samira Patel,Tyler Grant
-Samira Patel +1,Patel Party,Wedding Party,,Herb Chicken,VIP; gluten-free,Hannah Cho,
+Hannah Cho,Cho Household,Wedding Party,,Wild Mushroom Risotto,VIP; vegetarian,Sarah Walker,Tyler Grant
+Sarah Walker +1,Walker Party,Wedding Party,,Herb Chicken,VIP; gluten-free,Hannah Cho,
 Tyler Grant,Grant Household,College Friends,,Short Rib,,Marcus Reid,Hannah Cho
 Marcus Reid +1,Reid Party,College Friends,,Herb Chicken,,Tyler Grant,
 Rachel & Owen Sullivan,Sullivan Household,Work Colleagues,,Pan-Seared Salmon,,,
@@ -25,7 +25,7 @@ Elena Morales,Morales Household,Groom's Family,,Wild Mushroom Risotto,vegetarian
 Julian Park +1,Park Party,Wedding Party,,Short Rib,VIP,,
 Lauren & Ben Foster,Foster Household,College Friends,,Herb Chicken,,,
 Caleb Foster,Foster Household,College Friends,,Kids Pasta,kids; high-chair,Lauren Foster,
-Priya Nair +1,Nair Party,Work Colleagues,,Wild Mushroom Risotto,vegan; gluten-free,,
+Emily Turner +1,Turner Party,Work Colleagues,,Wild Mushroom Risotto,vegan; gluten-free,,
 Nathan & Chloe Price,Price Household,Childhood Friends,,Herb Chicken,,,
 Miriam Goldstein,Goldstein Household,Family Friends,,Pan-Seared Salmon,kosher,David Goldstein,
 David Goldstein,Goldstein Household,Family Friends,,Pan-Seared Salmon,kosher,Miriam Goldstein,
@@ -51,7 +51,7 @@ Jordan Ellis +1,Ellis Party,College Friends,,Wild Mushroom Risotto,vegetarian,,
 Kendra Vance,Vance Household,College Friends,,Pan-Seared Salmon,gluten-free,Simone Bell,
 Simone Bell,Bell Household,College Friends,,Herb Chicken,,Kendra Vance,
 Brett & Megan Ortiz,Ortiz Household,College Friends,,Short Rib,,,
-Derek & Anita Sharma,Sharma Household,Work Colleagues,,Wild Mushroom Risotto,vegetarian,,
+Derek & Laura Fletcher,Fletcher Household,Work Colleagues,,Wild Mushroom Risotto,vegetarian,,
 Phoebe Lin +1,Phoebe Lin Party,Work Colleagues,,Pan-Seared Salmon,dairy-free,,
 Grant Holloway,Holloway Household,Work Colleagues,,Short Rib,,Victor Chen,
 Victor Chen,Chen Household,Work Colleagues,,Herb Chicken,,Grant Holloway,
@@ -80,7 +80,7 @@ Dylan Harper +1,Harper Party,College Friends,,Herb Chicken,,,Claire Okafor
 Claire Okafor +1,Okafor Party,College Friends,,Wild Mushroom Risotto,vegan,,Dylan Harper
 Mina & Ethan Kwon,Kwon Household,College Friends,,Short Rib,,,
 Oliver & Tessa Shaw,Shaw Household,Work Colleagues,,Pan-Seared Salmon,,,
-Rajiv & Meera Deshmukh,Deshmukh Household,Work Colleagues,,Wild Mushroom Risotto,vegetarian; nut-allergy,,
+Robert & Megan Lawson,Lawson Household,Work Colleagues,,Wild Mushroom Risotto,vegetarian; nut-allergy,,
 Kelsey Newman +1,Newman Party,Work Colleagues,,Herb Chicken,,,
 Brent & Alicia Myers,Myers Household,Work Colleagues,,Short Rib,,,
 Connor & Sadie Reed,Reed Family,Childhood Friends,,Herb Chicken,,,
